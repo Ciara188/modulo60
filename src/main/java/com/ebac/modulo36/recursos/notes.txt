@@ -1,0 +1,23 @@
+-Crear base de datos con nombre: modulo36
+
+-Ejecutar las siguientes consultas:
+{
+"nombre": "Esmeralda Perez",
+"edad":"28",
+"profesion":"Software Engineer"
+}
+
+{
+"nombre": "Jose Luis Morales",
+"edad":"28",
+"profesion":"Software Engineer",
+"estado civil":"Casado"
+}
+
+-Crear tabla de telefonos y agregar informacion
+{
+"idUsuario":"<REEMPLAZAR_CON_IS_DEL_USUARIO>",
+"tipo":"Oficina",
+"numero":"+52 55-1111-5678"
+}
+
