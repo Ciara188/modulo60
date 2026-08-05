@@ -1,0 +1,6 @@
+-Descripción del proyecto: Proyecto con persistencia y conexión a base de datos mediante un jdbc y POJOS. 
+-Tecnologías utilizadas: Java. 
+-Instrucciones de instalación y uso: Instalar VS para su edición. 
+-Ejemplos de uso: Proyecto de HTML para un desarrollador jr. 
+-Capturas de pantalla (si es aplicable): no aplicable. 
+-Contribuciones (si es un proyecto colaborativo): no es un proyecto colaborativo.
